@@ -1,0 +1,453 @@
+PHASE 4 — SQL ANALYSIS RESULTS
+======================================================================
+
+Q1. Top 10 customers by total revenue
+-------------------------------------
+Customer_ID              Name          City  Total_Sales
+ CUST-01363       Tripti Dhar       Chennai  25730598.45
+ CUST-00333       Omisha Kant        Nagpur  17499061.76
+ CUST-01919    Gayathri Sarna Visakhapatnam  17381262.37
+ CUST-02079 Adweta Srinivasan Visakhapatnam  12797582.68
+ CUST-02083    Dhriti Kapadia        Nashik  12117382.58
+ CUST-02829       Vritti Pall     Ahmedabad  11896648.84
+ CUST-03484   Brinda Bhandari      Ludhiana  10731533.36
+ CUST-01892       Mohini Jain          Pune  10681665.65
+ CUST-02872         Maya Dave     Ahmedabad  10483673.16
+ CUST-00714       Yashvi Tank        Nagpur  10079461.11
+
+Q2. Top 10 customers by total profit contributed
+------------------------------------------------
+Customer_ID              Name  Total_Profit
+ CUST-01363       Tripti Dhar    5273674.54
+ CUST-00333       Omisha Kant    3491131.04
+ CUST-01919    Gayathri Sarna    3160031.69
+ CUST-02079 Adweta Srinivasan    2779412.53
+ CUST-02083    Dhriti Kapadia    2332109.26
+ CUST-01892       Mohini Jain    2324222.47
+ CUST-02829       Vritti Pall    2140903.79
+ CUST-03484   Brinda Bhandari    1922790.37
+ CUST-02872         Maya Dave    1897101.57
+ CUST-00714       Yashvi Tank    1758074.25
+
+Q3. Customers who have placed more than 20 orders (loyal customers)
+-------------------------------------------------------------------
+Customer_ID  Order_Count
+ CUST-01363          929
+ CUST-00333          718
+ CUST-01919          655
+ CUST-02079          472
+ CUST-03484          440
+ CUST-02083          438
+ CUST-02829          438
+ CUST-01892          418
+ CUST-02872          384
+ CUST-00714          362
+ CUST-03390          349
+ CUST-02339          347
+ CUST-03527          327
+ CUST-00786          312
+ CUST-03794          302
+
+Q4. One-time buyers (exactly 1 order)
+-------------------------------------
+ One_Time_Buyers
+             201
+
+Q5. Average order value (AOV) per customer segment
+--------------------------------------------------
+       Segment  Avg_Order_Value  Orders
+   Home Office         26299.48   10064
+     Corporate         26096.19   14246
+      Consumer         25970.90   42079
+Small Business         25681.74    5611
+
+Q6. Customer lifetime value (CLV) approximation = total profit per customer
+---------------------------------------------------------------------------
+Customer_ID              Name  Lifetime_Sales  Lifetime_Profit  Orders
+ CUST-01363       Tripti Dhar     25730598.45       5273674.54     929
+ CUST-00333       Omisha Kant     17499061.76       3491131.04     718
+ CUST-01919    Gayathri Sarna     17381262.37       3160031.69     655
+ CUST-02079 Adweta Srinivasan     12797582.68       2779412.53     472
+ CUST-02083    Dhriti Kapadia     12117382.58       2332109.26     438
+ CUST-01892       Mohini Jain     10681665.65       2324222.47     418
+ CUST-02829       Vritti Pall     11896648.84       2140903.79     438
+ CUST-03484   Brinda Bhandari     10731533.36       1922790.37     440
+ CUST-02872         Maya Dave     10483673.16       1897101.57     384
+ CUST-00714       Yashvi Tank     10079461.11       1758074.25     362
+ CUST-03390      Aarini Shere      8974511.83       1743480.20     349
+ CUST-02339     Aarna Chauhan      9465043.50       1730199.56     347
+ CUST-03794   Shivansh Sandhu      7730802.66       1496661.14     302
+ CUST-03343         Veer Arya      6606662.92       1470766.77     262
+ CUST-00786      Ekanta Mital      7853576.65       1371690.88     312
+
+Q7. Customers by gender - revenue comparison
+--------------------------------------------
+Gender  Total_Sales  Customers
+Female 1.012832e+09       1934
+  Male 8.605424e+08       1941
+
+Q8. Age-group wise spending pattern
+-----------------------------------
+Age_Group  Total_Sales  Orders
+    35-44 592670975.04   22848
+    25-34 485119588.59   18521
+    45-54 337730374.24   12951
+    18-24 314066564.93   12033
+      55+ 143786686.85    5647
+
+Q9. Highest selling products by quantity
+----------------------------------------
+     Product_Name  Total_Qty
+   Study Chair v2      15134
+   Curtain Set v2       8001
+      Yoga Mat v2       5696
+    Mixer Grinder       5498
+  Formal Shoes v2       4604
+      Football v2       3575
+   Cotton T-Shirt       3353
+         Leggings       2489
+Water Purifier v2       2454
+Queen Mattress v2       2304
+
+Q10. Highest profit category
+----------------------------
+        Category  Total_Profit
+       Furniture  161563246.47
+     Electronics  113475634.81
+  Home & Kitchen   43329096.50
+Sports & Fitness   18128641.76
+ Office Supplies   17693926.69
+        Clothing    7989909.46
+
+Q11. Loss-making products (negative total profit)
+-------------------------------------------------
+     Product_Name  Total_Profit
+      Sneakers v2     -13726.12
+  Formal Shirt v3      -9817.05
+   Cricket Kit v2      -7014.86
+ Mixer Grinder v3      -5494.55
+            Kurti      -5140.89
+    Casual Jacket      -5021.19
+      Leggings v5      -4578.35
+     Sticky Notes      -1841.82
+   Desk Organizer      -1504.73
+Desk Organizer v5      -1480.76
+
+Q12. Sub-category performance ranked by revenue
+-----------------------------------------------
+Sub_Category        Sales       Profit
+      Chairs 560517027.88 107184329.32
+     Mobiles 165450578.49  31594312.37
+    Cookware 151102916.25  22182915.32
+     Storage 146991523.25  21032233.31
+     Bedding 146068107.88  28122146.53
+       Decor 141114926.63  12181582.03
+     Laptops 120258930.66  50042331.07
+ Accessories  75939974.75  17649309.46
+      Tables  59797157.35  12443701.29
+       Audio  51999442.73  14189681.91
+  Stationery  47140977.83   9489365.57
+     Fitness  44678250.83   9511710.33
+     Outdoor  41371798.19   8616931.43
+  Appliances  36298769.81   4696356.36
+    Cleaning  25050663.12   4268242.79
+
+Q13. Products with profit margin below 10% (using window function for ranking)
+------------------------------------------------------------------------------
+Product_Name    Category  Margin_Pct
+Coffee Table   Furniture      -89.14
+   USB-C Hub Electronics        2.36
+
+Q14. Rank products within each category by total revenue (window function)
+--------------------------------------------------------------------------
+       Category         Product_Name        Sales  Rank_In_Category
+       Clothing      Formal Shoes v2  13229242.31                 1
+       Clothing       Cotton T-Shirt   8720663.23                 2
+       Clothing             Sneakers   4654076.12                 3
+    Electronics   Gaming Laptop X v4  53929590.49                 1
+    Electronics      OnePlus Nord v2  52450830.90                 2
+    Electronics    Business Notebook  30641245.95                 3
+      Furniture       Study Chair v2 511356869.81                 1
+      Furniture    Queen Mattress v2  75135840.24                 2
+      Furniture            Bookshelf  59915602.42                 3
+ Home & Kitchen        Mixer Grinder  92243902.02                 1
+ Home & Kitchen       Curtain Set v2  82152122.14                 2
+ Home & Kitchen Non-Stick Pan Set v3  16838048.54                 3
+Office Supplies         File Cabinet  23823489.04                 1
+Office Supplies              Pen Set  19321071.14                 2
+Office Supplies           Pen Set v5   6714841.24                 3
+
+Q15. Average discount given per category
+----------------------------------------
+        Category  Avg_Discount_Pct
+       Furniture              8.04
+Sports & Fitness              7.94
+  Home & Kitchen              7.91
+     Electronics              7.90
+        Clothing              7.84
+ Office Supplies              7.80
+
+Q16. Products never discounted vs heavily discounted (>20%) revenue comparison
+------------------------------------------------------------------------------
+ Discount_Band        Sales       Profit  Orders
+   Low (<=10%) 749435831.73 147055130.29   28663
+   No Discount 703994220.61 185684053.51   25253
+Medium (<=20%) 347023338.24  35232057.16   14459
+   High (>20%)  72920799.07  -5790785.27    3625
+
+Q17. Monthly sales trend
+------------------------
+  Month        Sales
+2022-01   2365640.57
+2022-02   8403176.20
+2022-03  13428247.97
+2022-04  17468506.15
+2022-05  20609217.20
+2022-06  24624294.72
+2022-07  31765363.37
+2022-08  32429745.59
+2022-09  36660297.90
+2022-10 108985176.86
+2022-11 113274154.26
+2022-12 124018170.52
+2023-01  48989797.51
+2023-02  43283296.52
+2023-03  50622532.73
+
+Q18. Revenue by year
+--------------------
+Year        Sales       Profit
+2022 534031991.31 104916271.10
+2023 803078237.40 153749319.59
+2024 536263960.94 103514865.00
+
+Q19. Quarter-over-quarter revenue growth (window function LAG)
+--------------------------------------------------------------
+Year  Quarter        Sales  QoQ_Growth_Pct
+2022        1  24197064.74             NaN
+2022        2  62702018.07          159.13
+2022        3 100855406.86           60.85
+2022        4 346277501.64          243.34
+2023        1 142895626.76          -58.73
+2023        2 148747249.50            4.10
+2023        3 153292355.81            3.06
+2023        4 358143005.33          133.63
+2024        1 132020300.33          -63.14
+2024        2  96473914.47          -26.92
+2024        3  69315169.53          -28.15
+2024        4 238454576.61          244.01
+
+Q20. Best performing month across all years (seasonality)
+---------------------------------------------------------
+Month_Num        Sales
+       12 324431051.23
+       11 315704216.93
+       10 302739815.42
+       08 109070088.19
+       07 108855379.69
+       03 108017883.19
+       05 106495301.14
+       09 105537464.32
+       06 100866254.96
+       04 100561625.94
+       01  97734866.35
+       02  93360242.29
+
+Q21. Day-of-week sales pattern
+------------------------------
+  Weekday        Sales  Orders
+Wednesday 271503510.19   10391
+   Sunday 270885521.52   10355
+ Thursday 268435353.26   10302
+   Friday 267275193.37   10360
+ Saturday 266771568.66   10266
+   Monday 265601206.63   10177
+  Tuesday 262901836.02   10149
+
+Q22. Year-to-date running total of sales (window function)
+----------------------------------------------------------
+Order_Date  Daily_Sales  Running_Total
+2022-01-04     15383.22       15383.22
+2022-01-06      8849.33       24232.55
+2022-01-08    154041.51      178274.06
+2022-01-09     21932.35      200206.41
+2022-01-10     62871.58      263077.99
+2022-01-11    128497.18      391575.17
+2022-01-12     27800.54      419375.71
+2022-01-13    109727.68      529103.39
+2022-01-14     92165.03      621268.42
+2022-01-15     89519.47      710787.89
+2022-01-16      7440.62      718228.51
+2022-01-17    140013.38      858241.89
+2022-01-18     21747.35      879989.24
+2022-01-19     77652.84      957642.08
+2022-01-20    146346.32     1103988.40
+
+Q23. Top city by revenue
+------------------------
+  City        Sales
+Nagpur 102233996.46
+
+Q24. Top 5 states by revenue
+----------------------------
+        State        Sales
+  Maharashtra 246712161.05
+   Tamil Nadu 205389630.14
+Uttar Pradesh 201172315.14
+      Gujarat 184722388.09
+    Karnataka 175037273.22
+
+Q25. Region-wise profit margin
+------------------------------
+ Region  Profit_Margin_Pct        Sales
+   West              19.60 480060114.35
+   East              19.46 243054362.80
+  South              19.40 625733488.62
+Central              18.98 123165812.05
+  North              18.95 401360411.83
+
+Q26. Worst performing 10 cities (with at least 20 orders, to exclude noise)
+---------------------------------------------------------------------------
+       City       Sales  Orders
+       Pune 44496935.30    1737
+  Hyderabad 45432434.26    1708
+Bhubaneswar 47042636.98    1713
+     Jaipur 48625565.21    1806
+   Vadodara 49251719.26    1926
+     Mumbai 49862922.38    1915
+     Nashik 50118306.91    1906
+      Surat 51821030.06    1964
+  Bengaluru 52554348.17    2008
+ Coimbatore 53957515.28    2134
+
+Q27. Segment performance by region (CTE)
+----------------------------------------
+ Region        Segment        Sales
+Central       Consumer  61622966.01
+Central      Corporate  31634395.64
+Central    Home Office  18414102.07
+Central Small Business  11494348.33
+   East       Consumer 140185008.03
+   East      Corporate  51810401.60
+   East    Home Office  36045489.14
+   East Small Business  15013464.03
+  North       Consumer 241090986.48
+  North      Corporate  74089477.97
+  North    Home Office  65383566.48
+  North Small Business  20796380.90
+  South       Consumer 337380938.13
+  South      Corporate 141057036.95
+  South    Home Office  88560395.82
+
+Q28. Customers whose spending is above the overall average order value (subquery)
+---------------------------------------------------------------------------------
+Customer_ID                Name  Avg_Order_Value
+ CUST-02101        Zayyan Soman        125962.61
+ CUST-03430         Amruta Dutt        125962.61
+ CUST-02191 Ekansh Balakrishnan        121432.67
+ CUST-00676         Gaurav Yogi        116152.92
+ CUST-03333          Hema Lalla        116152.92
+ CUST-03368         Zayan Dubey        116152.92
+ CUST-01693     Aadhya Kulkarni        115713.95
+ CUST-03612         Jason Devan        111871.53
+ CUST-02831         Lohit Hayer        111585.82
+ CUST-01207         Fitan Borde        110345.27
+ CUST-00724        Patrick Gara        110335.11
+ CUST-03099     Gautami Chhabra        108927.55
+ CUST-00898   David Rajagopalan        107456.55
+ CUST-01312      Kamya Chaudhry        105430.26
+ CUST-03244        Rachit Bhatt        105235.07
+
+Q29. Monthly new-customer acquisition count (CTE, first purchase date)
+----------------------------------------------------------------------
+Cohort_Month  New_Customers
+     2022-01            101
+     2022-02            251
+     2022-03            323
+     2022-04            324
+     2022-05            286
+     2022-06            303
+     2022-07            297
+     2022-08            231
+     2022-09            203
+     2022-10            455
+     2022-11            292
+     2022-12            207
+     2023-01             56
+     2023-02             56
+     2023-03             55
+
+Q30. RFM base query - Recency, Frequency, Monetary per customer (CTE)
+---------------------------------------------------------------------
+Customer_ID  Recency_Days  Frequency    Monetary
+ CUST-01363           0.0        929 25730598.45
+ CUST-00333           0.0        718 17499061.76
+ CUST-01919           2.0        655 17381262.37
+ CUST-02079           1.0        472 12797582.68
+ CUST-02083           0.0        438 12117382.58
+ CUST-02829           1.0        438 11896648.84
+ CUST-03484           3.0        440 10731533.36
+ CUST-01892           3.0        418 10681665.65
+ CUST-02872           0.0        384 10483673.16
+ CUST-00714           5.0        362 10079461.11
+ CUST-02339           2.0        347  9465043.50
+ CUST-03390           2.0        349  8974511.83
+ CUST-00786           6.0        312  7853576.65
+ CUST-03794           0.0        302  7730802.66
+ CUST-03527           2.0        327  7513604.50
+
+Q31. ABC classification base data - cumulative revenue % per product (window function)
+--------------------------------------------------------------------------------------
+         Product_Name        Sales  Cumulative_Pct
+       Study Chair v2 511356869.81           27.30
+        Mixer Grinder  92243902.02           32.22
+       Curtain Set v2  82152122.14           36.61
+    Queen Mattress v2  75135840.24           40.62
+            Bookshelf  59915602.42           43.81
+   Gaming Laptop X v4  53929590.49           46.69
+      OnePlus Nord v2  52450830.90           49.49
+    Business Notebook  30641245.95           51.13
+       Pixel Phone v2  28417427.01           52.65
+ Bluetooth Earbuds v3  26921734.51           54.08
+          Football v2  26540186.38           55.50
+         Bed Frame v3  25195828.17           56.84
+         File Cabinet  23823489.04           58.12
+Smart Home Speaker v2  21304443.89           59.25
+              Pen Set  19321071.14           60.28
+
+Q32. Products frequently bought by top-spending customers (basket-style subquery)
+---------------------------------------------------------------------------------
+     Product_Name  Purchases
+   Study Chair v2       2130
+   Curtain Set v2       1155
+      Yoga Mat v2        797
+    Mixer Grinder        794
+  Formal Shoes v2        645
+      Football v2        498
+   Cotton T-Shirt        477
+         Leggings        394
+Water Purifier v2        346
+Queen Mattress v2        345
+
+Q33. Shipping cost as % of sales, by region (efficiency check)
+--------------------------------------------------------------
+ Region  Shipping_Pct_Of_Sales
+  North                   0.82
+  South                   0.81
+   East                   0.81
+   West                   0.80
+Central                   0.80
+
+Q34. Repeat purchase rate by segment (HAVING + CTE)
+---------------------------------------------------
+       Segment  Repeat_Rate_Pct
+     Corporate            95.67
+      Consumer            94.90
+   Home Office            93.95
+Small Business            93.87
+
+Q35. Overall KPI summary in a single query
+------------------------------------------
+ Total_Revenue  Total_Orders  Avg_Order_Value  Total_Profit  Profit_Margin_Pct  Avg_Discount_Pct
+  1.873374e+09         72000         26019.09  362180455.69              19.33              7.92
+

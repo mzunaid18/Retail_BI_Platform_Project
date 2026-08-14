@@ -1,0 +1,15 @@
+PHASE 1 — DATA CLEANING LOG
+========================================
+RAW shapes -> customers:(4025, 8) products:(297, 6) orders:(72150, 10)
+Customers: removed 25 duplicate Customer_IDs
+Customers: 40 invalid ages set to NaN
+Customers: imputed 80 missing ages using segment median
+Products: fixed 3 rows with zero/negative Cost using Sub_Category median
+Products: 1 rows flagged where Selling_Price < Cost (kept, flagged for review)
+Orders: removed 150 duplicate Order_IDs
+Orders: 0 unparseable dates (dropped)
+Orders: imputed 721 missing Shipping_Cost values with median
+Orders: 1804 extreme Sales outliers detected (> Q3 + 3*IQR = 125,963); capped at threshold
+Orders: 0 rows with invalid Customer_ID/Product_ID references (dropped)
+Orders: 9540 rows have negative Profit (loss-making sales) — retained, this is a business signal not a data error
+CLEAN shapes -> customers:(4000, 8) products:(297, 7) orders:(72000, 10)

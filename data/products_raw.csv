@@ -1,0 +1,298 @@
+Product_ID,Product_Name,Category,Sub_Category,Cost,Selling_Price
+PROD-00001,Galaxy Smartphone,Electronics,Mobiles,23168.64,31722.52
+PROD-00002,Galaxy Smartphone v2,Electronics,Mobiles,13969.74,17850.42
+PROD-00003,Galaxy Smartphone v3,Electronics,Mobiles,5149.56,5883.26
+PROD-00004,Galaxy Smartphone v4,Electronics,Mobiles,12525.39,14428.32
+PROD-00005,Galaxy Smartphone v5,Electronics,Mobiles,6014.2,8838.22
+PROD-00006,Pixel Phone,Electronics,Mobiles,3191.01,4478.09
+PROD-00007,Pixel Phone v2,Electronics,Mobiles,13356.26,19964.47
+PROD-00008,Pixel Phone v3,Electronics,Mobiles,22597.16,28278.04
+PROD-00009,Pixel Phone v4,Electronics,Mobiles,24017.29,30844.01
+PROD-00010,OnePlus Nord,Electronics,Mobiles,26047.1,30455.55
+PROD-00011,OnePlus Nord v2,Electronics,Mobiles,44869.09,58463.93
+PROD-00012,OnePlus Nord v3,Electronics,Mobiles,16648.03,23729.94
+PROD-00013,Redmi Note,Electronics,Mobiles,17329.62,25618.52
+PROD-00014,Redmi Note v2,Electronics,Mobiles,21260.78,30390.37
+PROD-00015,iPhone Style,Electronics,Mobiles,6174.21,9161.49
+PROD-00016,iPhone Style v2,Electronics,Mobiles,33503.73,40574.3
+PROD-00017,iPhone Style v3,Electronics,Mobiles,7819.94,9821.89
+PROD-00018,iPhone Style v4,Electronics,Mobiles,43959.07,54088.89
+PROD-00019,iPhone Style v5,Electronics,Mobiles,21341.53,24178.0
+PROD-00020,UltraBook 14,Electronics,Laptops,18779.4,25646.42
+PROD-00021,UltraBook 14 v2,Electronics,Laptops,42960.92,57662.0
+PROD-00022,Gaming Laptop X,Electronics,Laptops,37131.17,50322.57
+PROD-00023,Gaming Laptop X v2,Electronics,Laptops,3274.15,4110.54
+PROD-00024,Gaming Laptop X v3,Electronics,Laptops,26536.4,40567.66
+PROD-00025,Gaming Laptop X v4,Electronics,Laptops,38872.17,47353.8
+PROD-00026,Gaming Laptop X v5   ,Electronics,Laptops,11074.78,13361.77
+PROD-00027,Chromebook Lite,Electronics,Laptops,41628.7,61887.16
+PROD-00028,Chromebook Lite v2,Electronics,Laptops,35207.43,45378.02
+PROD-00029,Chromebook Lite v3,Electronics,Laptops,23440.56,30933.63
+PROD-00030,Chromebook Lite v4,Electronics,Laptops,12522.82,16745.04
+PROD-00031,Chromebook Lite v5,Electronics,Laptops,2826.6,3326.0
+PROD-00032,Business Notebook,Electronics,Laptops,0.0,57825.08
+PROD-00033,Business Notebook v2,Electronics,Laptops,19894.78,26706.25
+PROD-00034,Wireless Mouse,Electronics,Accessories,17594.95,25310.96
+PROD-00035,Wireless Mouse v2,Electronics,Accessories,35612.14,51573.95
+PROD-00036,Bluetooth Earbuds,Electronics,Accessories,32933.61,39781.72
+PROD-00037,Bluetooth Earbuds v2,Electronics,Accessories,16201.69,21419.18
+PROD-00038,Bluetooth Earbuds v3,Electronics,Accessories,15889.5,22954.36
+PROD-00039,USB-C Hub,Electronics,Accessories,0.0,18666.85
+PROD-00040,USB-C Hub v2,Electronics,Accessories,18858.26,29067.43
+PROD-00041,USB-C Hub v3,Electronics,Accessories,11325.84,15666.22
+PROD-00042,USB-C Hub v4,Electronics,Accessories,20334.33,23395.47
+PROD-00043,USB-C Hub v5,Electronics,Accessories,22722.63,32310.0
+PROD-00044,Power Bank 20000mAh,Electronics,Accessories,23825.07,35618.61
+PROD-00045,Power Bank 20000mAh v2,Electronics,Accessories,14068.76,16278.78
+PROD-00046,Power Bank 20000mAh v3,Electronics,Accessories,42240.6,54178.83
+PROD-00047,Power Bank 20000mAh v4,Electronics,Accessories,26573.64,38812.43
+PROD-00048,Power Bank 20000mAh v5,Electronics,Accessories,15607.64,22286.94
+PROD-00049,Laptop Sleeve,Electronics,Accessories,7390.72,9203.34
+PROD-00050,Laptop Sleeve v2,Electronics,Accessories,7794.91,11449.39
+PROD-00051,Soundbar 2.1,Electronics,Audio,11185.24,15977.93
+PROD-00052,Soundbar 2.1 v2,Electronics,Audio,42533.48,57290.13
+PROD-00053,Soundbar 2.1 v3,Electronics,Audio,24991.27,32944.6
+PROD-00054,Wireless Headphones,Electronics,Audio,15676.22,20763.65
+PROD-00055,Wireless Headphones v2,Electronics,Audio,27722.13,42802.31
+PROD-00056,Portable Speaker,Electronics,Audio,42292.76,63046.91
+PROD-00057,Portable Speaker v2,Electronics,Audio,40177.18,53081.09
+PROD-00058,Portable Speaker v3,Electronics,Audio,30098.83,45295.09
+PROD-00059,Portable Speaker v4,Electronics,Audio,18593.36,28513.99
+PROD-00060,Smart Home Speaker,Electronics,Audio,19586.69,26999.58
+PROD-00061,Smart Home Speaker v2,Electronics,Audio,32376.51,49495.74
+PROD-00062,Smart Home Speaker v3,Electronics,Audio,12140.81,17492.92
+PROD-00063,Ergonomic Office Chair,Furniture,Chairs,16199.49,20014.14
+PROD-00064,Ergonomic Office Chair v2,Furniture,Chairs,23566.28,31990.18
+PROD-00065,Ergonomic Office Chair v3,Furniture,Chairs,20236.05,25474.1
+PROD-00066,Ergonomic Office Chair v4,Furniture,Chairs,15060.69,20866.02
+PROD-00067,Study Chair,Furniture,Chairs,12861.43,15501.88
+PROD-00068,Study Chair v2,Furniture,Chairs,28895.25,38717.64
+PROD-00069,Study Chair v3,Furniture,Chairs,22336.91,28965.39
+PROD-00070,Recliner,Furniture,Chairs,11427.79,14799.91
+PROD-00071,Recliner v2,Furniture,Chairs,12984.86,17581.47
+PROD-00072,Recliner v3,Furniture,Chairs,16851.93,22476.7
+PROD-00073,Recliner v4,Furniture,Chairs,5081.83,6775.67
+PROD-00074,Recliner v5   ,Furniture,Chairs,6070.19,7127.85
+PROD-00075,Bar Stool,Furniture,Chairs,28060.2,38726.68
+PROD-00076,Bar Stool v2,Furniture,Chairs,20193.31,26105.33
+PROD-00077,Study Table,Furniture,Tables,27378.65,38174.33
+PROD-00078,Study Table v2,Furniture,Tables,23352.09,29855.22
+PROD-00079,Study Table v3,Furniture,Tables,28848.34,42487.79
+PROD-00080,Dining Table 4-Seater,Furniture,Tables,25793.72,30798.82
+PROD-00081,Dining Table 4-Seater v2,Furniture,Tables,9003.74,11190.02
+PROD-00082,Dining Table 4-Seater v3,Furniture,Tables,9002.19,13393.69
+PROD-00083,Dining Table 4-Seater v4,Furniture,Tables,2118.28,2441.79
+PROD-00084,Dining Table 4-Seater v5,Furniture,Tables,9088.75,10960.54
+PROD-00085,Coffee Table,Furniture,Tables,0.0,11525.78
+PROD-00086,Coffee Table v2,Furniture,Tables,17418.05,19551.44
+PROD-00087,Coffee Table v3,Furniture,Tables,13564.5,17571.32
+PROD-00088,Coffee Table v4,Furniture,Tables,4481.62,6322.4
+PROD-00089,Coffee Table v5,Furniture,Tables,21420.4,30630.83
+PROD-00090,Foldable Desk,Furniture,Tables,22179.96,24842.06
+PROD-00091,Foldable Desk v2,Furniture,Tables,28672.92,42152.34
+PROD-00092,Foldable Desk v3,Furniture,Tables,27234.67,30686.03
+PROD-00093,Foldable Desk v4,Furniture,Tables,28095.13,41249.52
+PROD-00094,Bookshelf,Furniture,Storage,25311.91,29364.69
+PROD-00095,Bookshelf v2,Furniture,Storage,22476.81,34451.65
+PROD-00096,Bookshelf v3,Furniture,Storage,20742.16,28320.13
+PROD-00097,Bookshelf v4,Furniture,Storage,28434.13,37261.87
+PROD-00098,Wardrobe 3-Door,Furniture,Storage,18459.65,24455.81
+PROD-00099,Wardrobe 3-Door v2,Furniture,Storage,28065.97,32352.1
+PROD-00100,Wardrobe 3-Door v3,Furniture,Storage,15632.25,22125.72
+PROD-00101,Wardrobe 3-Door v4,Furniture,Storage,24006.91,32906.22
+PROD-00102,Wardrobe 3-Door v5,Furniture,Storage,27376.83,41751.21
+PROD-00103,Shoe Rack,Furniture,Storage,3052.39,3946.8
+PROD-00104,Shoe Rack v2,Furniture,Storage,1875.62,2366.37
+PROD-00105,Shoe Rack v3,Furniture,Storage,16661.8,25186.67
+PROD-00106,Shoe Rack v4,Furniture,Storage,25580.76,30052.91
+PROD-00107,Storage Cabinet,Furniture,Storage,3879.27,5327.73
+PROD-00108,Storage Cabinet v2,Furniture,Storage,16525.0,20400.81
+PROD-00109,Storage Cabinet v3,Furniture,Storage,27104.25,41165.06
+PROD-00110,Storage Cabinet v4,Furniture,Storage,12795.21,19229.03
+PROD-00111,Storage Cabinet v5,Furniture,Storage,12257.73,17612.29
+PROD-00112,Queen Mattress,Furniture,Bedding,14907.14,17481.76
+PROD-00113,Queen Mattress v2,Furniture,Bedding,27924.5,36728.02
+PROD-00114,Queen Mattress v3,Furniture,Bedding,22353.23,28564.85
+PROD-00115,Queen Mattress v4,Furniture,Bedding,1743.77,2028.4
+PROD-00116,Queen Mattress v5,Furniture,Bedding,15491.12,21946.03
+PROD-00117,Bed Frame,Furniture,Bedding,10840.38,15383.15
+PROD-00118,Bed Frame v2,Furniture,Bedding,21320.7,30332.8
+PROD-00119,Bed Frame v3,Furniture,Bedding,15384.63,23283.12
+PROD-00120,Bed Frame v4,Furniture,Bedding,15288.86,20083.66
+PROD-00121,Bed Frame v5,Furniture,Bedding,6942.17,8693.62
+PROD-00122,Pillow Set,Furniture,Bedding,2419.23,3368.58
+PROD-00123,Pillow Set v2,Furniture,Bedding,8357.83,10453.86
+PROD-00124,Pillow Set v3,Furniture,Bedding,23399.46,29499.82
+PROD-00125,Pillow Set v4,Furniture,Bedding,8175.24,9750.57
+PROD-00126,Cotton T-Shirt,Clothing,Men,2369.6,2786.11
+PROD-00127,Cotton T-Shirt v2,Clothing,Men,1470.51,1967.51
+PROD-00128,Cotton T-Shirt v3,Clothing,Men,2124.69,2958.23
+PROD-00129,Formal Shirt,Clothing,Men,2470.02,2813.95
+PROD-00130,Formal Shirt v2,Clothing,Men,1030.03,1277.71
+PROD-00131,Formal Shirt v3,Clothing,Men,608.85,757.62
+PROD-00132,Formal Shirt v4,Clothing,Men,1067.34,1434.94
+PROD-00133,Formal Shirt v5,Clothing,Men,2058.37,2642.69
+PROD-00134,Denim Jeans,Clothing,Men,2214.52,2800.37
+PROD-00135,Denim Jeans v2,Clothing,Men,1012.79,1370.01
+PROD-00136,Casual Jacket,Clothing,Men,266.41,307.52
+PROD-00137,Casual Jacket v2,Clothing,Men,1370.31,2090.34
+PROD-00138,Kurti,Clothing,Women,2220.23,2570.79
+PROD-00139,Kurti v2,Clothing,Women,2569.69,3687.22
+PROD-00140,Kurti v3,Clothing,Women,1910.65,2813.86
+PROD-00141,Kurti v4,Clothing,Women,1331.51,1618.11
+PROD-00142,Saree,Clothing,Women,1633.67,2215.26
+PROD-00143,Saree v2,Clothing,Women,1707.31,2327.03
+PROD-00144,Saree v3,Clothing,Women,2856.37,4307.31
+PROD-00145,Saree v4,Clothing,Women,2652.01,3884.16
+PROD-00146,Saree v5,Clothing,Women,2841.6,3302.94
+PROD-00147,Leggings,Clothing,Women,942.35,1256.03
+PROD-00148,Leggings v2,Clothing,Women,2570.3,3437.06
+PROD-00149,Leggings v3,Clothing,Women,2294.5,2706.94
+PROD-00150,Leggings v4,Clothing,Women,906.76,1300.9
+PROD-00151,Leggings v5,Clothing,Women,661.26,840.52
+PROD-00152,Ethnic Dress,Clothing,Women,941.63,1196.28
+PROD-00153,Ethnic Dress v2,Clothing,Women,2183.31,2790.65
+PROD-00154,Ethnic Dress v3,Clothing,Women,1754.74,2040.71
+PROD-00155,Kids T-Shirt,Clothing,Kids,2454.05,3138.86
+PROD-00156,Kids T-Shirt v2,Clothing,Kids,2015.9,2886.6
+PROD-00157,Kids T-Shirt v3,Clothing,Kids,787.05,1180.9
+PROD-00158,School Uniform,Clothing,Kids,1925.43,2511.44
+PROD-00159,School Uniform v2,Clothing,Kids,710.54,1083.71
+PROD-00160,Kids Shoes,Clothing,Kids,2314.19,2798.9
+PROD-00161,Kids Shoes v2,Clothing,Kids,1145.59,1681.91
+PROD-00162,Running Shoes,Clothing,Footwear,2147.9,3112.92
+PROD-00163,Running Shoes v2,Clothing,Footwear,1435.36,2049.82
+PROD-00164,Formal Shoes,Clothing,Footwear,1282.18,1552.52
+PROD-00165,Formal Shoes v2,Clothing,Footwear,1971.5,3035.49
+PROD-00166,Sandals,Clothing,Footwear,1069.68,1410.07
+PROD-00167,Sandals v2,Clothing,Footwear,2087.2,2823.66
+PROD-00168,Sandals v3,Clothing,Footwear,2561.6,3708.04
+PROD-00169,Sandals v4,Clothing,Footwear,363.23,562.76
+PROD-00170,Sandals v5,Clothing,Footwear,2306.73,3440.44
+PROD-00171,Sneakers,Clothing,Footwear,2023.35,3011.15
+PROD-00172,Sneakers v2,Clothing,Footwear,514.67,653.39
+PROD-00173,Non-Stick Pan Set,Home & Kitchen,Cookware,17577.85,21211.4
+PROD-00174,Non-Stick Pan Set v2,Home & Kitchen,Cookware,1933.55,2820.84
+PROD-00175,Non-Stick Pan Set v3,Home & Kitchen,Cookware,16775.53,19961.88
+PROD-00176,Pressure Cooker,Home & Kitchen,Cookware,17145.18,24265.75
+PROD-00177,Pressure Cooker v2,Home & Kitchen,Cookware,10593.62,15646.86
+PROD-00178,Pressure Cooker v3,Home & Kitchen,Cookware,8617.29,10370.2
+PROD-00179,Pressure Cooker v4,Home & Kitchen,Cookware,5983.11,8000.74
+PROD-00180,Pressure Cooker v5,Home & Kitchen,Cookware,10814.08,15857.76
+PROD-00181,Induction Cooktop,Home & Kitchen,Cookware,15910.51,21797.2
+PROD-00182,Induction Cooktop v2,Home & Kitchen,Cookware,15703.4,18882.75
+PROD-00183,Induction Cooktop v3,Home & Kitchen,Cookware,1381.26,2065.9
+PROD-00184,Induction Cooktop v4,Home & Kitchen,Cookware,1880.87,2306.09
+PROD-00185,Mixer Grinder,Home & Kitchen,Cookware,14028.25,18181.49
+PROD-00186,Mixer Grinder v2,Home & Kitchen,Cookware,17575.75,21936.84
+PROD-00187,Mixer Grinder v3,Home & Kitchen,Cookware,632.68,790.4
+PROD-00188,Microwave Oven,Home & Kitchen,Appliances,11730.27,15034.14
+PROD-00189,Microwave Oven v2,Home & Kitchen,Appliances,10883.51,16291.93
+PROD-00190,Microwave Oven v3,Home & Kitchen,Appliances,18284.71,22570.08
+PROD-00191,Microwave Oven v4,Home & Kitchen,Appliances,9457.95,12826.23
+PROD-00192,Refrigerator 250L,Home & Kitchen,Appliances,19002.6,29442.73
+PROD-00193,Refrigerator 250L v2,Home & Kitchen,Appliances,5013.98,7183.03
+PROD-00194,Washing Machine,Home & Kitchen,Appliances,7809.41,8773.77
+PROD-00195,Washing Machine v2,Home & Kitchen,Appliances,581.35,766.24
+PROD-00196,Air Fryer,Home & Kitchen,Appliances,9971.36,11264.69
+PROD-00197,Air Fryer v2,Home & Kitchen,Appliances,13863.78,17280.11
+PROD-00198,Air Fryer v3,Home & Kitchen,Appliances,11373.9,14210.5
+PROD-00199,Air Fryer v4,Home & Kitchen,Appliances,3675.83,4760.51
+PROD-00200,Air Fryer v5,Home & Kitchen,Appliances,4952.56,6685.78
+PROD-00201,Water Purifier,Home & Kitchen,Appliances,4297.04,5752.08
+PROD-00202,Water Purifier v2,Home & Kitchen,Appliances,3484.62,4908.15
+PROD-00203,Water Purifier v3,Home & Kitchen,Appliances,15177.18,17718.9
+PROD-00204,Water Purifier v4,Home & Kitchen,Appliances,9568.93,11008.81
+PROD-00205,Water Purifier v5,Home & Kitchen,Appliances,12124.38,14957.77
+PROD-00206,Wall Clock,Home & Kitchen,Decor,10741.44,14420.47
+PROD-00207,Wall Clock v2,Home & Kitchen,Decor,18517.35,25111.49
+PROD-00208,Wall Clock v3,Home & Kitchen,Decor,11826.77,15288.59
+PROD-00209,Table Lamp,Home & Kitchen,Decor,19001.96,27632.46
+PROD-00210,Table Lamp v2,Home & Kitchen,Decor,5993.94,8889.07
+PROD-00211,Table Lamp v3,Home & Kitchen,Decor,8874.97,13102.36
+PROD-00212,Table Lamp v4,Home & Kitchen,Decor,16528.61,19854.4
+PROD-00213,Photo Frame Set,Home & Kitchen,Decor,14142.37,17606.92
+PROD-00214,Photo Frame Set v2,Home & Kitchen,Decor,6230.86,7772.56
+PROD-00215,Photo Frame Set v3,Home & Kitchen,Decor,14621.14,17820.61
+PROD-00216,Photo Frame Set v4,Home & Kitchen,Decor,417.75,596.36
+PROD-00217,Photo Frame Set v5,Home & Kitchen,Decor,3755.22,4374.56
+PROD-00218,Curtain Set,Home & Kitchen,Decor,5055.32,6487.78
+PROD-00219,Curtain Set v2,Home & Kitchen,Decor,9727.76,11081.52
+PROD-00220,Curtain Set v3,Home & Kitchen,Decor,19423.24,27734.58
+PROD-00221,Curtain Set v4,Home & Kitchen,Decor,6734.6,8465.66
+PROD-00222,Curtain Set v5,Home & Kitchen,Decor,9191.43,12769.52
+PROD-00223,Vacuum Cleaner,Home & Kitchen,Cleaning,3268.91,3926.74
+PROD-00224,Vacuum Cleaner v2,Home & Kitchen,Cleaning,17244.92,21214.52
+PROD-00225,Vacuum Cleaner v3,Home & Kitchen,Cleaning,7851.82,11735.7
+PROD-00226,Vacuum Cleaner v4,Home & Kitchen,Cleaning,13397.7,16974.03
+PROD-00227,Mop Set,Home & Kitchen,Cleaning,13800.51,15573.38
+PROD-00228,Mop Set v2,Home & Kitchen,Cleaning,14818.6,19700.1
+PROD-00229,Mop Set v3,Home & Kitchen,Cleaning,16338.37,25005.78
+PROD-00230,Mop Set v4,Home & Kitchen,Cleaning,18545.46,28021.89
+PROD-00231,Laundry Basket,Home & Kitchen,Cleaning,10438.53,13307.68
+PROD-00232,Laundry Basket v2,Home & Kitchen,Cleaning,9514.69,13479.04
+PROD-00233,Notebook Pack,Office Supplies,Stationery,7077.78,8557.07
+PROD-00234,Notebook Pack v2,Office Supplies,Stationery,7349.64,10807.85
+PROD-00235,Pen Set,Office Supplies,Stationery,7831.91,11736.18
+PROD-00236,Pen Set v2,Office Supplies,Stationery,2275.5,2652.23
+PROD-00237,Pen Set v3,Office Supplies,Stationery,942.32,1173.4
+PROD-00238,Pen Set v4,Office Supplies,Stationery,4932.76,7230.72
+PROD-00239,Pen Set v5,Office Supplies,Stationery,7199.04,9993.81
+PROD-00240,Sticky Notes,Office Supplies,Stationery,94.77,113.74
+PROD-00241,Sticky Notes v2,Office Supplies,Stationery,842.82,1075.63
+PROD-00242,File Organizer,Office Supplies,Stationery,4035.74,4595.34
+PROD-00243,File Organizer v2,Office Supplies,Stationery,2820.4,3376.15
+PROD-00244,File Organizer v3,Office Supplies,Stationery,5194.21,6854.47
+PROD-00245,File Organizer v4,Office Supplies,Stationery,3987.78,5199.7
+PROD-00246,File Organizer v5,Office Supplies,Stationery,7650.36,9274.81
+PROD-00247,Inkjet Printer,Office Supplies,Printers,4157.48,5972.17
+PROD-00248,Inkjet Printer v2,Office Supplies,Printers,4476.91,6802.57
+PROD-00249,Inkjet Printer v3,Office Supplies,Printers,3054.85,4030.51
+PROD-00250,Inkjet Printer v4,Office Supplies,Printers,753.75,1041.58
+PROD-00251,Inkjet Printer v5,Office Supplies,Printers,2341.29,2783.64
+PROD-00252,Laser Printer,Office Supplies,Printers,4379.02,5906.83
+PROD-00253,Laser Printer v2,Office Supplies,Printers,653.18,927.67
+PROD-00254,Laser Printer v3,Office Supplies,Printers,5008.99,6017.19
+PROD-00255,Laser Printer v4,Office Supplies,Printers,3782.01,5407.29
+PROD-00256,Printer Ink Cartridge,Office Supplies,Printers,4259.01,5494.38
+PROD-00257,Printer Ink Cartridge v2,Office Supplies,Printers,2612.59,3611.83
+PROD-00258,Printer Ink Cartridge v3,Office Supplies,Printers,7515.91,10588.79
+PROD-00259,Printer Ink Cartridge v4,Office Supplies,Printers,644.23,849.16
+PROD-00260,Printer Ink Cartridge v5,Office Supplies,Printers,7132.05,8277.59
+PROD-00261,File Cabinet   ,Office Supplies,Storage,7911.56,12089.65
+PROD-00262,File Cabinet v2,Office Supplies,Storage,672.28,1022.79
+PROD-00263,File Cabinet v3,Office Supplies,Storage,2936.9,4356.08
+PROD-00264,File Cabinet v4,Office Supplies,Storage,3376.15,4421.3
+PROD-00265,File Cabinet v5,Office Supplies,Storage,5092.23,7399.14
+PROD-00266,Desk Organizer,Office Supplies,Storage,318.62,438.12
+PROD-00267,Desk Organizer v2,Office Supplies,Storage,1534.53,1946.95
+PROD-00268,Desk Organizer v3,Office Supplies,Storage,2816.35,3722.36
+PROD-00269,Desk Organizer v4,Office Supplies,Storage,2706.38,3156.09
+PROD-00270,Desk Organizer v5,Office Supplies,Storage,1207.75,1370.05
+PROD-00271,Yoga Mat,Sports & Fitness,Fitness,7212.66,11038.35
+PROD-00272,Yoga Mat v2,Sports & Fitness,Fitness,2000.43,3054.44
+PROD-00273,Dumbbell Set,Sports & Fitness,Fitness,11080.41,15447.47
+PROD-00274,Dumbbell Set v2,Sports & Fitness,Fitness,9785.58,14438.55
+PROD-00275,Resistance Bands,Sports & Fitness,Fitness,1871.72,2502.57
+PROD-00276,Resistance Bands v2,Sports & Fitness,Fitness,10547.24,14474.32
+PROD-00277,Resistance Bands v3,Sports & Fitness,Fitness,12541.85,14436.63
+PROD-00278,Treadmill,Sports & Fitness,Fitness,10453.31,14108.12
+PROD-00279,Treadmill v2,Sports & Fitness,Fitness,5873.66,7437.92
+PROD-00280,Treadmill v3,Sports & Fitness,Fitness,9426.24,14168.85
+PROD-00281,Treadmill v4,Sports & Fitness,Fitness,7593.79,11198.04
+PROD-00282,Cricket Kit,Sports & Fitness,Outdoor,6211.7,7230.6
+PROD-00283,Cricket Kit v2,Sports & Fitness,Outdoor,1204.13,1375.21
+PROD-00284,Cricket Kit v3,Sports & Fitness,Outdoor,5888.21,7448.66
+PROD-00285,Badminton Racket Set,Sports & Fitness,Outdoor,10853.67,15622.92
+PROD-00286,Badminton Racket Set v2,Sports & Fitness,Outdoor,1047.55,1272.86
+PROD-00287,Badminton Racket Set v3,Sports & Fitness,Outdoor,4331.65,5871.44
+PROD-00288,Badminton Racket Set v4,Sports & Fitness,Outdoor,2424.37,2854.93
+PROD-00289,Badminton Racket Set v5,Sports & Fitness,Outdoor,14173.7,20775.91
+PROD-00290,Football,Sports & Fitness,Outdoor,2955.63,3827.02
+PROD-00291,Football v2,Sports & Fitness,Outdoor,5527.64,8071.08
+PROD-00292,Football v3,Sports & Fitness,Outdoor,7800.13,9164.96
+PROD-00293,Football v4,Sports & Fitness,Outdoor,11163.18,14407.89
+PROD-00294,Football v5,Sports & Fitness,Outdoor,4164.99,5337.29
+PROD-00295,Cycling Helmet,Sports & Fitness,Outdoor,7617.02,9654.88
+PROD-00296,Cycling Helmet v2,Sports & Fitness,Outdoor,3856.01,4979.48
+PROD-00297,Cycling Helmet v3,Sports & Fitness,Outdoor,581.84,844.93
